@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-01T16:18:51.298Z",
+  "lastChecked": "2026-12-01T17:19:24.867Z",
   "amazon": {
     "items": {
       "B0GXCBJG9L": {
@@ -101,12 +101,13 @@
       "B0GXCHBRTC": {
         "key": "B0GXCHBRTC",
         "title": "Magic: The Gathering Reality Fracture Play Booster Box | 30 Packs",
-        "price": "$120.77",
+        "price": "$120.71",
         "available": true,
-        "lowStockNote": null,
+        "lowStockNote": "Only 1 left in stock",
         "url": "https://www.amazon.com/dp/B0GXCHBRTC",
         "tabs": [
-          "home"
+          "home",
+          "new_releases"
         ],
         "everAvailable": true
       },
@@ -142,19 +143,21 @@
         "lowStockNote": null,
         "url": "https://www.amazon.com/dp/B0GXC9SDV9",
         "tabs": [
-          "home"
+          "home",
+          "new_releases"
         ],
         "everAvailable": true
       },
       "B0GXC9W89R": {
         "key": "B0GXC9W89R",
         "title": "Magic: The Gathering Reality Fracture Bundle | Includes 9 Play Boosters, 30 Lands, 1 Foil Alt-Art Promo Card + Exclusive Accessories",
-        "price": "$53.85",
+        "price": "$53.08",
         "available": true,
         "lowStockNote": null,
         "url": "https://www.amazon.com/dp/B0GXC9W89R",
         "tabs": [
-          "home"
+          "home",
+          "new_releases"
         ],
         "everAvailable": true
       },
@@ -190,7 +193,8 @@
         "lowStockNote": null,
         "url": "https://www.amazon.com/dp/B0H6H2D3JF",
         "tabs": [
-          "home"
+          "home",
+          "new_releases"
         ],
         "everAvailable": true
       },
@@ -221,12 +225,13 @@
       "B0H6H1XTK6": {
         "key": "B0H6H1XTK6",
         "title": "Magic: The Gathering | Star Trek Bundle",
-        "price": "$58.93",
+        "price": "$58.85",
         "available": true,
         "lowStockNote": null,
         "url": "https://www.amazon.com/dp/B0H6H1XTK6",
         "tabs": [
-          "home"
+          "home",
+          "new_releases"
         ],
         "everAvailable": true
       },
@@ -286,7 +291,8 @@
         "lowStockNote": null,
         "url": "https://www.amazon.com/dp/B0GXCBW828",
         "tabs": [
-          "home"
+          "home",
+          "new_releases"
         ],
         "everAvailable": true
       },
@@ -298,7 +304,8 @@
         "lowStockNote": null,
         "url": "https://www.amazon.com/dp/B0GXCH6X4K",
         "tabs": [
-          "home"
+          "home",
+          "new_releases"
         ],
         "everAvailable": true
       },
@@ -310,7 +317,8 @@
         "lowStockNote": null,
         "url": "https://www.amazon.com/dp/B0GXCKJ5JH",
         "tabs": [
-          "home"
+          "home",
+          "new_releases"
         ],
         "everAvailable": true
       },
@@ -358,7 +366,8 @@
         "lowStockNote": null,
         "url": "https://www.amazon.com/dp/B0GF4MXFPC",
         "tabs": [
-          "home"
+          "home",
+          "new_releases"
         ],
         "everAvailable": true
       },
@@ -382,7 +391,8 @@
         "lowStockNote": null,
         "url": "https://www.amazon.com/dp/B0G867CCWN",
         "tabs": [
-          "home"
+          "home",
+          "new_releases"
         ],
         "everAvailable": true
       },
@@ -418,7 +428,8 @@
         "lowStockNote": null,
         "url": "https://www.amazon.com/dp/B0G87CB5VB",
         "tabs": [
-          "home"
+          "home",
+          "new_releases"
         ],
         "everAvailable": true
       },
@@ -461,7 +472,7 @@
       "B0GF44MVBP": {
         "key": "B0GF44MVBP",
         "title": "Magic: The Gathering | Marvel Super Heroes Commander Deck Bundle - Includes All 4 Decks (Avengers Assemble, Wakanda Forever, The Fantastic Four, Doom Prevails)",
-        "price": "$189.94",
+        "price": "$214.99",
         "available": true,
         "lowStockNote": null,
         "url": "https://www.amazon.com/dp/B0GF44MVBP",
@@ -1080,7 +1091,7 @@
         "title": "Magic: The Gathering | Star Trek Commander Deck - Federation Fleet",
         "price": "$53.95",
         "available": true,
-        "lowStockNote": "Only 1 left in stock",
+        "lowStockNote": null,
         "url": "https://www.amazon.com/dp/B0H6H5PT8N",
         "tabs": [
           "new_releases"
