@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-09T17:19:21.629Z",
+  "lastChecked": "2026-12-09T18:19:18.720Z",
   "amazon": {
     "items": {
       "B0GXCBJG9L": {
@@ -293,7 +293,7 @@
       "B0GXCH6X4K": {
         "key": "B0GXCH6X4K",
         "title": "Magic: The Gathering Foundations Commander Deck - Keen Engineering | 100-Card Deck + Accessories",
-        "price": "$35.71",
+        "price": "$30.56",
         "available": true,
         "lowStockNote": null,
         "url": "https://www.amazon.com/dp/B0GXCH6X4K",
@@ -365,9 +365,9 @@
       "B0G87JWX8L": {
         "key": "B0G87JWX8L",
         "title": "Magic: The Gathering | Marvel Super Heroes Beginner Box | 2-Player Card Game | Includes 2 Tutorial Decks, 8 Themed Half-Decks, 2 Playboards, 2 Spindowns, and More",
-        "price": "$26.87",
+        "price": "$26.95",
         "available": true,
-        "lowStockNote": "Only 1 left in stock",
+        "lowStockNote": null,
         "url": "https://www.amazon.com/dp/B0G87JWX8L",
         "tabs": [
           "new_releases"
@@ -461,7 +461,7 @@
       "B0GF44MVBP": {
         "key": "B0GF44MVBP",
         "title": "Magic: The Gathering | Marvel Super Heroes Commander Deck Bundle - Includes All 4 Decks (Avengers Assemble, Wakanda Forever, The Fantastic Four, Doom Prevails)",
-        "price": "$204.94",
+        "price": "$194.99",
         "available": true,
         "lowStockNote": null,
         "url": "https://www.amazon.com/dp/B0GF44MVBP",
@@ -485,9 +485,9 @@
       "B0G87FZZQQ": {
         "key": "B0G87FZZQQ",
         "title": "Magic: The Gathering | Marvel Super Heroes Commander Deck - Wakanda Forever (100-Card Deck + Accessories)",
-        "price": "$43.99",
+        "price": "$42.99",
         "available": true,
-        "lowStockNote": null,
+        "lowStockNote": "Only 5 left in stock",
         "url": "https://www.amazon.com/dp/B0G87FZZQQ",
         "tabs": [
           "new_releases"
@@ -1049,7 +1049,7 @@
       "B0HNRWLLSX": {
         "key": "B0HNRWLLSX",
         "title": "Nauctis: The Sunken Realm Commander Deck - Blood in the Water | 100-Card Magic: The Gathering Deck + Accessories",
-        "price": null,
+        "price": "$49.99",
         "available": false,
         "lowStockNote": null,
         "url": "https://www.amazon.com/dp/B0HNRWLLSX",
@@ -1075,7 +1075,7 @@
         "title": "Magic: The Gathering | Star Trek Commander Deck - Federation Fleet",
         "price": "$53.95",
         "available": true,
-        "lowStockNote": "Only 2 left in stock",
+        "lowStockNote": "Only 1 left in stock",
         "url": "https://www.amazon.com/dp/B0H6H5PT8N",
         "tabs": [
           "new_releases"
@@ -1085,7 +1085,7 @@
       "B0H6GXL5PR": {
         "key": "B0H6GXL5PR",
         "title": "Magic: The Gathering | Star Trek Commander Deck - Landing Party",
-        "price": "$57.20",
+        "price": "$54.43",
         "available": true,
         "lowStockNote": null,
         "url": "https://www.amazon.com/dp/B0H6GXL5PR",
@@ -1119,7 +1119,22 @@
         "everAvailable": true
       }
     },
-    "pendingRestock": {}
+    "pendingRestock": {
+      "B0HNRWLLSX": {
+        "item": {
+          "key": "B0HNRWLLSX",
+          "title": "Nauctis: The Sunken Realm Commander Deck - Blood in the Water | 100-Card Magic: The Gathering Deck + Accessories",
+          "price": "$49.99",
+          "available": true,
+          "lowStockNote": null,
+          "url": "https://www.amazon.com/dp/B0HNRWLLSX",
+          "tabs": [
+            "preorder"
+          ]
+        },
+        "firstSeenAt": 1796840358720
+      }
+    }
   },
   "bestbuy": {
     "items": {
