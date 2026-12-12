@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-12T13:19:06.942Z",
+  "lastChecked": "2026-12-12T14:19:42.013Z",
   "amazon": {
     "items": {
       "B0GXCBJG9L": {
@@ -837,7 +837,6 @@
         "lowStockNote": null,
         "url": "https://www.amazon.com/dp/B0HK5SVVTY",
         "tabs": [
-          "home",
           "preorder"
         ],
         "everAvailable": true
@@ -934,7 +933,6 @@
         "lowStockNote": null,
         "url": "https://www.amazon.com/dp/B0HK6BMDNT",
         "tabs": [
-          "home",
           "preorder"
         ],
         "everAvailable": true
@@ -995,7 +993,6 @@
         "lowStockNote": null,
         "url": "https://www.amazon.com/dp/B0HNTPPHD7",
         "tabs": [
-          "home",
           "preorder"
         ],
         "everAvailable": true
@@ -1008,7 +1005,6 @@
         "lowStockNote": null,
         "url": "https://www.amazon.com/dp/B0HNRHT397",
         "tabs": [
-          "home",
           "preorder"
         ],
         "everAvailable": true
@@ -1021,7 +1017,6 @@
         "lowStockNote": null,
         "url": "https://www.amazon.com/dp/B0HNR3ZXMR",
         "tabs": [
-          "home",
           "preorder"
         ],
         "everAvailable": true
@@ -1065,7 +1060,7 @@
       "B0HNRWLLSX": {
         "key": "B0HNRWLLSX",
         "title": "Nauctis: The Sunken Realm Commander Deck - Blood in the Water | 100-Card Magic: The Gathering Deck + Accessories",
-        "price": null,
+        "price": "$49.99",
         "available": false,
         "lowStockNote": null,
         "url": "https://www.amazon.com/dp/B0HNRWLLSX",
@@ -1135,7 +1130,22 @@
         "everAvailable": true
       }
     },
-    "pendingRestock": {}
+    "pendingRestock": {
+      "B0HNRWLLSX": {
+        "item": {
+          "key": "B0HNRWLLSX",
+          "title": "Nauctis: The Sunken Realm Commander Deck - Blood in the Water | 100-Card Magic: The Gathering Deck + Accessories",
+          "price": "$49.99",
+          "available": true,
+          "lowStockNote": null,
+          "url": "https://www.amazon.com/dp/B0HNRWLLSX",
+          "tabs": [
+            "preorder"
+          ]
+        },
+        "firstSeenAt": 1797085182014
+      }
+    }
   },
   "bestbuy": {
     "items": {
