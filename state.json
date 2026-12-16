@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-15T23:20:21.536Z",
+  "lastChecked": "2026-12-16T00:19:38.037Z",
   "amazon": {
     "items": {
       "B0GXCBJG9L": {
@@ -826,7 +826,7 @@
         "lowStockNote": null,
         "url": "https://www.amazon.com/dp/B0HK5SVVTY",
         "tabs": [
-          "home"
+          "preorder"
         ],
         "everAvailable": true
       },
@@ -922,7 +922,7 @@
         "lowStockNote": null,
         "url": "https://www.amazon.com/dp/B0HK6BMDNT",
         "tabs": [
-          "home"
+          "preorder"
         ],
         "everAvailable": true
       },
@@ -982,7 +982,7 @@
         "lowStockNote": null,
         "url": "https://www.amazon.com/dp/B0HNTPPHD7",
         "tabs": [
-          "home"
+          "preorder"
         ],
         "everAvailable": true
       },
@@ -994,7 +994,7 @@
         "lowStockNote": null,
         "url": "https://www.amazon.com/dp/B0HNRHT397",
         "tabs": [
-          "home"
+          "preorder"
         ],
         "everAvailable": true
       },
@@ -1006,7 +1006,7 @@
         "lowStockNote": null,
         "url": "https://www.amazon.com/dp/B0HNR3ZXMR",
         "tabs": [
-          "home"
+          "preorder"
         ],
         "everAvailable": true
       },
