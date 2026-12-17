@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-16T23:19:25.436Z",
+  "lastChecked": "2026-12-17T00:18:51.544Z",
   "amazon": {
     "items": {
       "B0GXCBJG9L": {
@@ -106,8 +106,7 @@
         "lowStockNote": null,
         "url": "https://www.amazon.com/dp/B0GXCHBRTC",
         "tabs": [
-          "home",
-          "new_releases"
+          "home"
         ],
         "everAvailable": true
       },
@@ -143,21 +142,19 @@
         "lowStockNote": null,
         "url": "https://www.amazon.com/dp/B0GXC9SDV9",
         "tabs": [
-          "home",
-          "new_releases"
+          "home"
         ],
         "everAvailable": true
       },
       "B0GXC9W89R": {
         "key": "B0GXC9W89R",
         "title": "Magic: The Gathering Reality Fracture Bundle | Includes 9 Play Boosters, 30 Lands, 1 Foil Alt-Art Promo Card, Exclusive Accessories",
-        "price": "$56.27",
+        "price": "$56.21",
         "available": true,
         "lowStockNote": null,
         "url": "https://www.amazon.com/dp/B0GXC9W89R",
         "tabs": [
-          "home",
-          "new_releases"
+          "home"
         ],
         "everAvailable": true
       },
@@ -193,8 +190,7 @@
         "lowStockNote": null,
         "url": "https://www.amazon.com/dp/B0H6H2D3JF",
         "tabs": [
-          "home",
-          "new_releases"
+          "home"
         ],
         "everAvailable": true
       },
@@ -230,8 +226,7 @@
         "lowStockNote": null,
         "url": "https://www.amazon.com/dp/B0H6H1XTK6",
         "tabs": [
-          "home",
-          "new_releases"
+          "home"
         ],
         "everAvailable": true
       },
@@ -291,8 +286,7 @@
         "lowStockNote": null,
         "url": "https://www.amazon.com/dp/B0GXCBW828",
         "tabs": [
-          "home",
-          "new_releases"
+          "home"
         ],
         "everAvailable": true
       },
@@ -304,21 +298,19 @@
         "lowStockNote": null,
         "url": "https://www.amazon.com/dp/B0GXCH6X4K",
         "tabs": [
-          "home",
-          "new_releases"
+          "home"
         ],
         "everAvailable": true
       },
       "B0GXCKJ5JH": {
         "key": "B0GXCKJ5JH",
         "title": "Magic: The Gathering Foundations Commander Deck - Wretched Ranks | 100-Card Deck + Accessories",
-        "price": "$41.57",
+        "price": "$41.45",
         "available": true,
-        "lowStockNote": "Only 3 left in stock",
+        "lowStockNote": "Only 2 left in stock",
         "url": "https://www.amazon.com/dp/B0GXCKJ5JH",
         "tabs": [
-          "home",
-          "new_releases"
+          "home"
         ],
         "everAvailable": true
       },
@@ -366,8 +358,7 @@
         "lowStockNote": null,
         "url": "https://www.amazon.com/dp/B0GF4MXFPC",
         "tabs": [
-          "home",
-          "new_releases"
+          "home"
         ],
         "everAvailable": true
       },
@@ -391,8 +382,7 @@
         "lowStockNote": null,
         "url": "https://www.amazon.com/dp/B0G867CCWN",
         "tabs": [
-          "home",
-          "new_releases"
+          "home"
         ],
         "everAvailable": true
       },
@@ -428,8 +418,7 @@
         "lowStockNote": "Only 12 left in stock",
         "url": "https://www.amazon.com/dp/B0G87CB5VB",
         "tabs": [
-          "home",
-          "new_releases"
+          "home"
         ],
         "everAvailable": true
       },
@@ -820,7 +809,7 @@
       "B0H6GZS4P6": {
         "key": "B0H6GZS4P6",
         "title": "Magic: The Gathering | Star Trek Scene Box - Divergent Timeline",
-        "price": "$33.99",
+        "price": "$34.71",
         "available": true,
         "lowStockNote": null,
         "url": "https://www.amazon.com/dp/B0H6GZS4P6",
@@ -1065,7 +1054,7 @@
       "B0HNRWLLSX": {
         "key": "B0HNRWLLSX",
         "title": "Nauctis: The Sunken Realm Commander Deck - Blood in the Water | 100-Card Magic: The Gathering Deck + Accessories",
-        "price": "$49.99",
+        "price": null,
         "available": false,
         "lowStockNote": null,
         "url": "https://www.amazon.com/dp/B0HNRWLLSX",
@@ -1135,22 +1124,7 @@
         "everAvailable": true
       }
     },
-    "pendingRestock": {
-      "B0HNRWLLSX": {
-        "item": {
-          "key": "B0HNRWLLSX",
-          "title": "Nauctis: The Sunken Realm Commander Deck - Blood in the Water | 100-Card Magic: The Gathering Deck + Accessories",
-          "price": "$49.99",
-          "available": true,
-          "lowStockNote": null,
-          "url": "https://www.amazon.com/dp/B0HNRWLLSX",
-          "tabs": [
-            "preorder"
-          ]
-        },
-        "firstSeenAt": 1797463165436
-      }
-    }
+    "pendingRestock": {}
   },
   "bestbuy": {
     "items": {
