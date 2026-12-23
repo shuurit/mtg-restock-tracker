@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-23T12:19:22.060Z",
+  "lastChecked": "2026-12-23T13:19:09.811Z",
   "amazon": {
     "items": {
       "B0GXCBJG9L": {
@@ -101,7 +101,7 @@
       "B0GXCHBRTC": {
         "key": "B0GXCHBRTC",
         "title": "Magic: The Gathering Reality Fracture Play Booster Box | 30 Packs",
-        "price": "$129.99",
+        "price": "$127.85",
         "available": true,
         "lowStockNote": null,
         "url": "https://www.amazon.com/dp/B0GXCHBRTC",
@@ -149,7 +149,7 @@
       "B0GXC9W89R": {
         "key": "B0GXC9W89R",
         "title": "Magic: The Gathering Reality Fracture Bundle | Includes 9 Play Boosters, 30 Lands, 1 Foil Alt-Art Promo Card, Exclusive Accessories",
-        "price": "$56.39",
+        "price": "$53.43",
         "available": true,
         "lowStockNote": null,
         "url": "https://www.amazon.com/dp/B0GXC9W89R",
@@ -305,9 +305,9 @@
       "B0GXCKJ5JH": {
         "key": "B0GXCKJ5JH",
         "title": "Magic: The Gathering Foundations Commander Deck - Wretched Ranks | 100-Card Deck + Accessories",
-        "price": "$44.45",
+        "price": "$44.37",
         "available": true,
-        "lowStockNote": null,
+        "lowStockNote": "Only 6 left in stock",
         "url": "https://www.amazon.com/dp/B0GXCKJ5JH",
         "tabs": [
           "new_releases"
@@ -353,9 +353,9 @@
       "B0GF4MXFPC": {
         "key": "B0GF4MXFPC",
         "title": "Magic: The Gathering Marvel Super Heroes Play Booster Box | 30 Packs, Collectible Trading Card Game",
-        "price": "$126.99",
+        "price": "$122.26",
         "available": true,
-        "lowStockNote": "Only 2 left in stock",
+        "lowStockNote": null,
         "url": "https://www.amazon.com/dp/B0GF4MXFPC",
         "tabs": [
           "new_releases"
@@ -365,9 +365,9 @@
       "B0G87JWX8L": {
         "key": "B0G87JWX8L",
         "title": "Magic: The Gathering | Marvel Super Heroes Beginner Box | 2-Player Card Game | Includes 2 Tutorial Decks, 8 Themed Half-Decks, 2 Playboards, 2 Spindowns, and More",
-        "price": "$26.90",
+        "price": "$29.99",
         "available": true,
-        "lowStockNote": "Only 18 left in stock",
+        "lowStockNote": null,
         "url": "https://www.amazon.com/dp/B0G87JWX8L",
         "tabs": [
           "new_releases"
@@ -403,7 +403,7 @@
         "title": "Magic: The Gathering | Marvel Super Heroes Collector Booster | 1 Pack of 15 Cards | Collectible Trading Card Game",
         "price": "$44.90",
         "available": true,
-        "lowStockNote": "Only 3 left in stock",
+        "lowStockNote": "Only 4 left in stock",
         "url": "https://www.amazon.com/dp/B0G8836V29",
         "tabs": [
           "new_releases"
@@ -413,7 +413,7 @@
       "B0G87CB5VB": {
         "key": "B0G87CB5VB",
         "title": "Magic: The Gathering Marvel Super Heroes Bundle | Includes 9 Play Boosters, 30 Lands, 1 Foil Alt-Art Promo Card, Exclusive Accessories, Collectible Trading Card Game",
-        "price": "$49.95",
+        "price": "$49.76",
         "available": true,
         "lowStockNote": null,
         "url": "https://www.amazon.com/dp/B0G87CB5VB",
@@ -425,7 +425,7 @@
       "B0G87RDQPV": {
         "key": "B0G87RDQPV",
         "title": "Magic: The Gathering | Marvel Super Heroes - Bundle: Gift Edition (Deluxe Bundle with 1 Collector Booster, 9 Play Boosters, 30 Lands, 1 Alt-Art Card + Exclusive Accessories)",
-        "price": "$90.05",
+        "price": "$90.03",
         "available": true,
         "lowStockNote": null,
         "url": "https://www.amazon.com/dp/B0G87RDQPV",
@@ -473,9 +473,9 @@
       "B0G86YW5XX": {
         "key": "B0G86YW5XX",
         "title": "Magic: The Gathering Marvel Super Heroes Commander Deck | Avengers Assemble, 100-Card Deck + Accessories",
-        "price": "$49.99",
+        "price": "$52.00",
         "available": true,
-        "lowStockNote": "Only 1 left in stock",
+        "lowStockNote": null,
         "url": "https://www.amazon.com/dp/B0G86YW5XX",
         "tabs": [
           "new_releases"
@@ -485,9 +485,9 @@
       "B0G87FZZQQ": {
         "key": "B0G87FZZQQ",
         "title": "Magic: The Gathering Marvel Super Heroes Commander Deck | Wakanda Forever, 100-Card Deck + Accessories",
-        "price": "$44.45",
+        "price": "$42.75",
         "available": true,
-        "lowStockNote": null,
+        "lowStockNote": "Only 4 left in stock",
         "url": "https://www.amazon.com/dp/B0G87FZZQQ",
         "tabs": [
           "new_releases"
@@ -509,9 +509,9 @@
       "B0G87C83NR": {
         "key": "B0G87C83NR",
         "title": "Magic: The Gathering Marvel Super Heroes Commander Deck | Doom Prevails, 100-Card Deck + Accessories",
-        "price": "$77.99",
+        "price": "$80.00",
         "available": true,
-        "lowStockNote": "Only 1 left in stock",
+        "lowStockNote": null,
         "url": "https://www.amazon.com/dp/B0G87C83NR",
         "tabs": [
           "new_releases"
@@ -1037,7 +1037,7 @@
       "B0HNRT8VVZ": {
         "key": "B0HNRT8VVZ",
         "title": "Nauctis: The Sunken Realm Commander Deck - Terrors of the Abyss | 100-Card Magic: The Gathering Deck + Accessories",
-        "price": "$49.99",
+        "price": null,
         "available": false,
         "lowStockNote": null,
         "url": "https://www.amazon.com/dp/B0HNRT8VVZ",
@@ -1085,9 +1085,9 @@
       "B0H6GXL5PR": {
         "key": "B0H6GXL5PR",
         "title": "Magic: The Gathering | Star Trek Commander Deck - Landing Party",
-        "price": "$58.94",
+        "price": "$58.87",
         "available": true,
-        "lowStockNote": "Only 8 left in stock",
+        "lowStockNote": null,
         "url": "https://www.amazon.com/dp/B0H6GXL5PR",
         "tabs": [
           "new_releases"
@@ -1119,22 +1119,7 @@
         "everAvailable": true
       }
     },
-    "pendingRestock": {
-      "B0HNRT8VVZ": {
-        "item": {
-          "key": "B0HNRT8VVZ",
-          "title": "Nauctis: The Sunken Realm Commander Deck - Terrors of the Abyss | 100-Card Magic: The Gathering Deck + Accessories",
-          "price": "$49.99",
-          "available": true,
-          "lowStockNote": null,
-          "url": "https://www.amazon.com/dp/B0HNRT8VVZ",
-          "tabs": [
-            "preorder"
-          ]
-        },
-        "firstSeenAt": 1798024763288
-      }
-    }
+    "pendingRestock": {}
   },
   "bestbuy": {
     "items": {
