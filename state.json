@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-24T03:19:04.241Z",
+  "lastChecked": "2026-12-24T04:19:11.375Z",
   "amazon": {
     "items": {
       "B0GXCBJG9L": {
@@ -106,8 +106,7 @@
         "lowStockNote": null,
         "url": "https://www.amazon.com/dp/B0GXCHBRTC",
         "tabs": [
-          "home",
-          "new_releases"
+          "home"
         ],
         "everAvailable": true
       },
@@ -143,8 +142,7 @@
         "lowStockNote": null,
         "url": "https://www.amazon.com/dp/B0GXC9SDV9",
         "tabs": [
-          "home",
-          "new_releases"
+          "home"
         ],
         "everAvailable": true
       },
@@ -153,11 +151,10 @@
         "title": "Magic: The Gathering Reality Fracture Bundle | Includes 9 Play Boosters, 30 Lands, 1 Foil Alt-Art Promo Card, Exclusive Accessories",
         "price": "$53.43",
         "available": true,
-        "lowStockNote": null,
+        "lowStockNote": "Only 7 left in stock",
         "url": "https://www.amazon.com/dp/B0GXC9W89R",
         "tabs": [
-          "home",
-          "new_releases"
+          "home"
         ],
         "everAvailable": true
       },
@@ -193,8 +190,7 @@
         "lowStockNote": null,
         "url": "https://www.amazon.com/dp/B0H6H2D3JF",
         "tabs": [
-          "home",
-          "new_releases"
+          "home"
         ],
         "everAvailable": true
       },
@@ -225,13 +221,12 @@
       "B0H6H1XTK6": {
         "key": "B0H6H1XTK6",
         "title": "Magic: The Gathering | Star Trek Bundle",
-        "price": "$52.98",
+        "price": "$52.97",
         "available": true,
         "lowStockNote": null,
         "url": "https://www.amazon.com/dp/B0H6H1XTK6",
         "tabs": [
-          "home",
-          "new_releases"
+          "home"
         ],
         "everAvailable": true
       },
@@ -291,8 +286,7 @@
         "lowStockNote": null,
         "url": "https://www.amazon.com/dp/B0GXCBW828",
         "tabs": [
-          "home",
-          "new_releases"
+          "home"
         ],
         "everAvailable": true
       },
@@ -304,21 +298,19 @@
         "lowStockNote": "Only 6 left in stock",
         "url": "https://www.amazon.com/dp/B0GXCH6X4K",
         "tabs": [
-          "home",
-          "new_releases"
+          "home"
         ],
         "everAvailable": true
       },
       "B0GXCKJ5JH": {
         "key": "B0GXCKJ5JH",
         "title": "Magic: The Gathering Foundations Commander Deck - Wretched Ranks | 100-Card Deck + Accessories",
-        "price": "$43.11",
+        "price": "$42.95",
         "available": true,
         "lowStockNote": "Only 5 left in stock",
         "url": "https://www.amazon.com/dp/B0GXCKJ5JH",
         "tabs": [
-          "home",
-          "new_releases"
+          "home"
         ],
         "everAvailable": true
       },
@@ -366,8 +358,7 @@
         "lowStockNote": null,
         "url": "https://www.amazon.com/dp/B0GF4MXFPC",
         "tabs": [
-          "home",
-          "new_releases"
+          "home"
         ],
         "everAvailable": true
       },
@@ -391,8 +382,7 @@
         "lowStockNote": null,
         "url": "https://www.amazon.com/dp/B0G867CCWN",
         "tabs": [
-          "home",
-          "new_releases"
+          "home"
         ],
         "everAvailable": true
       },
@@ -428,8 +418,7 @@
         "lowStockNote": null,
         "url": "https://www.amazon.com/dp/B0G87CB5VB",
         "tabs": [
-          "home",
-          "new_releases"
+          "home"
         ],
         "everAvailable": true
       },
@@ -1053,7 +1042,7 @@
       "B0HNRT8VVZ": {
         "key": "B0HNRT8VVZ",
         "title": "Nauctis: The Sunken Realm Commander Deck - Terrors of the Abyss | 100-Card Magic: The Gathering Deck + Accessories",
-        "price": null,
+        "price": "$49.99",
         "available": false,
         "lowStockNote": null,
         "url": "https://www.amazon.com/dp/B0HNRT8VVZ",
@@ -1077,8 +1066,8 @@
       "B0HNR4L1NY": {
         "key": "B0HNR4L1NY",
         "title": "Nauctis: The Sunken Realm Commander Deck - Seal the Deal | 100-Card Magic: The Gathering Deck + Accessories",
-        "price": "$49.99",
-        "available": true,
+        "price": null,
+        "available": false,
         "lowStockNote": null,
         "url": "https://www.amazon.com/dp/B0HNR4L1NY",
         "tabs": [
@@ -1135,7 +1124,22 @@
         "everAvailable": true
       }
     },
-    "pendingRestock": {}
+    "pendingRestock": {
+      "B0HNRT8VVZ": {
+        "item": {
+          "key": "B0HNRT8VVZ",
+          "title": "Nauctis: The Sunken Realm Commander Deck - Terrors of the Abyss | 100-Card Magic: The Gathering Deck + Accessories",
+          "price": "$49.99",
+          "available": true,
+          "lowStockNote": null,
+          "url": "https://www.amazon.com/dp/B0HNRT8VVZ",
+          "tabs": [
+            "preorder"
+          ]
+        },
+        "firstSeenAt": 1798085951375
+      }
+    }
   },
   "bestbuy": {
     "items": {
