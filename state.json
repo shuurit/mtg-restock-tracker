@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-25T08:19:52.674Z",
+  "lastChecked": "2026-12-25T09:19:07.846Z",
   "amazon": {
     "items": {
       "B0GXCBJG9L": {
@@ -151,7 +151,7 @@
         "title": "Magic: The Gathering Reality Fracture Bundle | Includes 9 Play Boosters, 30 Lands, 1 Foil Alt-Art Promo Card, Exclusive Accessories",
         "price": "$53.43",
         "available": true,
-        "lowStockNote": "Only 10 left in stock",
+        "lowStockNote": null,
         "url": "https://www.amazon.com/dp/B0GXC9W89R",
         "tabs": [
           "home"
@@ -221,7 +221,7 @@
       "B0H6H1XTK6": {
         "key": "B0H6H1XTK6",
         "title": "Magic: The Gathering | Star Trek Bundle",
-        "price": "$52.96",
+        "price": "$51.82",
         "available": true,
         "lowStockNote": null,
         "url": "https://www.amazon.com/dp/B0H6H1XTK6",
@@ -377,7 +377,7 @@
       "B0G867CCWN": {
         "key": "B0G867CCWN",
         "title": "Magic: The Gathering | Marvel Super Heroes - Draft Night (1 Collector Booster, 12 Play Boosters, 90 Lands)",
-        "price": "$89.92",
+        "price": "$87.00",
         "available": true,
         "lowStockNote": null,
         "url": "https://www.amazon.com/dp/B0G867CCWN",
@@ -826,7 +826,8 @@
         "lowStockNote": null,
         "url": "https://www.amazon.com/dp/B0HK5SVVTY",
         "tabs": [
-          "home"
+          "home",
+          "preorder"
         ],
         "everAvailable": true
       },
@@ -922,7 +923,8 @@
         "lowStockNote": null,
         "url": "https://www.amazon.com/dp/B0HK6BMDNT",
         "tabs": [
-          "home"
+          "home",
+          "preorder"
         ],
         "everAvailable": true
       },
@@ -982,7 +984,8 @@
         "lowStockNote": null,
         "url": "https://www.amazon.com/dp/B0HNTPPHD7",
         "tabs": [
-          "home"
+          "home",
+          "preorder"
         ],
         "everAvailable": true
       },
@@ -994,7 +997,8 @@
         "lowStockNote": null,
         "url": "https://www.amazon.com/dp/B0HNRHT397",
         "tabs": [
-          "home"
+          "home",
+          "preorder"
         ],
         "everAvailable": true
       },
@@ -1006,7 +1010,8 @@
         "lowStockNote": null,
         "url": "https://www.amazon.com/dp/B0HNR3ZXMR",
         "tabs": [
-          "home"
+          "home",
+          "preorder"
         ],
         "everAvailable": true
       },
