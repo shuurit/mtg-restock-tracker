@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-26T17:19:07.851Z",
+  "lastChecked": "2026-12-26T18:19:38.776Z",
   "amazon": {
     "items": {
       "B0GXCBJG9L": {
@@ -826,7 +826,6 @@
         "lowStockNote": null,
         "url": "https://www.amazon.com/dp/B0HK5SVVTY",
         "tabs": [
-          "home",
           "preorder"
         ],
         "everAvailable": true
@@ -923,7 +922,6 @@
         "lowStockNote": null,
         "url": "https://www.amazon.com/dp/B0HK6BMDNT",
         "tabs": [
-          "home",
           "preorder"
         ],
         "everAvailable": true
@@ -984,7 +982,6 @@
         "lowStockNote": null,
         "url": "https://www.amazon.com/dp/B0HNTPPHD7",
         "tabs": [
-          "home",
           "preorder"
         ],
         "everAvailable": true
@@ -997,7 +994,6 @@
         "lowStockNote": null,
         "url": "https://www.amazon.com/dp/B0HNRHT397",
         "tabs": [
-          "home",
           "preorder"
         ],
         "everAvailable": true
@@ -1010,7 +1006,6 @@
         "lowStockNote": null,
         "url": "https://www.amazon.com/dp/B0HNR3ZXMR",
         "tabs": [
-          "home",
           "preorder"
         ],
         "everAvailable": true
@@ -1066,7 +1061,7 @@
       "B0HNR4L1NY": {
         "key": "B0HNR4L1NY",
         "title": "Nauctis: The Sunken Realm Commander Deck - Seal the Deal | 100-Card Magic: The Gathering Deck + Accessories",
-        "price": "$49.99",
+        "price": null,
         "available": false,
         "lowStockNote": null,
         "url": "https://www.amazon.com/dp/B0HNR4L1NY",
@@ -1124,22 +1119,7 @@
         "everAvailable": true
       }
     },
-    "pendingRestock": {
-      "B0HNR4L1NY": {
-        "item": {
-          "key": "B0HNR4L1NY",
-          "title": "Nauctis: The Sunken Realm Commander Deck - Seal the Deal | 100-Card Magic: The Gathering Deck + Accessories",
-          "price": "$49.99",
-          "available": true,
-          "lowStockNote": null,
-          "url": "https://www.amazon.com/dp/B0HNR4L1NY",
-          "tabs": [
-            "preorder"
-          ]
-        },
-        "firstSeenAt": 1798305547851
-      }
-    }
+    "pendingRestock": {}
   },
   "bestbuy": {
     "items": {
