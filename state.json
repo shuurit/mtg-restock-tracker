@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-27T18:19:27.895Z",
+  "lastChecked": "2026-12-27T19:19:42.200Z",
   "amazon": {
     "items": {
       "B0GXCBJG9L": {
@@ -826,7 +826,6 @@
         "lowStockNote": null,
         "url": "https://www.amazon.com/dp/B0HK5SVVTY",
         "tabs": [
-          "home",
           "preorder"
         ],
         "everAvailable": true
@@ -923,7 +922,6 @@
         "lowStockNote": null,
         "url": "https://www.amazon.com/dp/B0HK6BMDNT",
         "tabs": [
-          "home",
           "preorder"
         ],
         "everAvailable": true
@@ -984,7 +982,6 @@
         "lowStockNote": null,
         "url": "https://www.amazon.com/dp/B0HNTPPHD7",
         "tabs": [
-          "home",
           "preorder"
         ],
         "everAvailable": true
@@ -997,7 +994,6 @@
         "lowStockNote": null,
         "url": "https://www.amazon.com/dp/B0HNRHT397",
         "tabs": [
-          "home",
           "preorder"
         ],
         "everAvailable": true
@@ -1010,7 +1006,6 @@
         "lowStockNote": null,
         "url": "https://www.amazon.com/dp/B0HNR3ZXMR",
         "tabs": [
-          "home",
           "preorder"
         ],
         "everAvailable": true
@@ -1564,7 +1559,7 @@
         "key": "6649563",
         "title": "Wizards of The Coast - Magic: The Gathering Teenage Mutant Ninja Turtles Commander Deck - Turtle Power!",
         "price": "$69.99",
-        "available": true,
+        "available": false,
         "url": "https://www.bestbuy.com/product/wizards-of-the-coast-magic-the-gathering-teenage-mutant-ninja-turtles-commander-deck-turtle-power/JJ8VP7WWLQ/sku/6649563",
         "everAvailable": true
       },
