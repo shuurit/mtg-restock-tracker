@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-28T13:19:29.981Z",
+  "lastChecked": "2026-12-28T14:19:48.391Z",
   "amazon": {
     "items": {
       "B0GXCBJG9L": {
@@ -1037,7 +1037,7 @@
       "B0HNRT8VVZ": {
         "key": "B0HNRT8VVZ",
         "title": "Nauctis: The Sunken Realm Commander Deck - Terrors of the Abyss | 100-Card Magic: The Gathering Deck + Accessories",
-        "price": null,
+        "price": "$49.99",
         "available": false,
         "lowStockNote": null,
         "url": "https://www.amazon.com/dp/B0HNRT8VVZ",
@@ -1119,7 +1119,22 @@
         "everAvailable": true
       }
     },
-    "pendingRestock": {}
+    "pendingRestock": {
+      "B0HNRT8VVZ": {
+        "item": {
+          "key": "B0HNRT8VVZ",
+          "title": "Nauctis: The Sunken Realm Commander Deck - Terrors of the Abyss | 100-Card Magic: The Gathering Deck + Accessories",
+          "price": "$49.99",
+          "available": true,
+          "lowStockNote": null,
+          "url": "https://www.amazon.com/dp/B0HNRT8VVZ",
+          "tabs": [
+            "preorder"
+          ]
+        },
+        "firstSeenAt": 1798467588391
+      }
+    }
   },
   "bestbuy": {
     "items": {
