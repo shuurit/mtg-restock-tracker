@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-28T23:24:43.189Z",
+  "lastChecked": "2026-12-29T00:18:54.592Z",
   "amazon": {
     "items": {
       "B0GXCBJG9L": {
@@ -101,7 +101,7 @@
       "B0GXCHBRTC": {
         "key": "B0GXCHBRTC",
         "title": "Magic: The Gathering Reality Fracture Play Booster Box | 30 Packs",
-        "price": "$135.53",
+        "price": "$135.61",
         "available": true,
         "lowStockNote": null,
         "url": "https://www.amazon.com/dp/B0GXCHBRTC",
@@ -151,7 +151,7 @@
         "title": "Magic: The Gathering Reality Fracture Bundle | Includes 9 Play Boosters, 30 Lands, 1 Foil Alt-Art Promo Card, Exclusive Accessories",
         "price": "$53.43",
         "available": true,
-        "lowStockNote": null,
+        "lowStockNote": "Only 7 left in stock",
         "url": "https://www.amazon.com/dp/B0GXC9W89R",
         "tabs": [
           "home"
@@ -305,7 +305,7 @@
       "B0GXCKJ5JH": {
         "key": "B0GXCKJ5JH",
         "title": "Magic: The Gathering Foundations Commander Deck - Wretched Ranks | 100-Card Deck + Accessories",
-        "price": "$41.01",
+        "price": "$44.93",
         "available": true,
         "lowStockNote": null,
         "url": "https://www.amazon.com/dp/B0GXCKJ5JH",
@@ -979,7 +979,7 @@
       "B0HNTPPHD7": {
         "key": "B0HNTPPHD7",
         "title": "Magic: The Gathering Nauctis: The Sunken Realm Booster Display | 30 Packs + 1 Sunken Treasures Box Topper Card",
-        "price": "$169.99",
+        "price": "$125.61",
         "available": true,
         "lowStockNote": null,
         "url": "https://www.amazon.com/dp/B0HNTPPHD7",
@@ -1066,7 +1066,7 @@
       "B0HNR4L1NY": {
         "key": "B0HNR4L1NY",
         "title": "Nauctis: The Sunken Realm Commander Deck - Seal the Deal | 100-Card Magic: The Gathering Deck + Accessories",
-        "price": null,
+        "price": "$49.99",
         "available": false,
         "lowStockNote": null,
         "url": "https://www.amazon.com/dp/B0HNR4L1NY",
@@ -1124,7 +1124,22 @@
         "everAvailable": true
       }
     },
-    "pendingRestock": {}
+    "pendingRestock": {
+      "B0HNR4L1NY": {
+        "item": {
+          "key": "B0HNR4L1NY",
+          "title": "Nauctis: The Sunken Realm Commander Deck - Seal the Deal | 100-Card Magic: The Gathering Deck + Accessories",
+          "price": "$49.99",
+          "available": true,
+          "lowStockNote": null,
+          "url": "https://www.amazon.com/dp/B0HNR4L1NY",
+          "tabs": [
+            "preorder"
+          ]
+        },
+        "firstSeenAt": 1798503534593
+      }
+    }
   },
   "bestbuy": {
     "items": {
