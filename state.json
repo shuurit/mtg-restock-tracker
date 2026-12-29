@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-29T18:19:33.637Z",
+  "lastChecked": "2026-12-29T19:19:18.230Z",
   "amazon": {
     "items": {
       "B0GXCBJG9L": {
@@ -77,7 +77,7 @@
       "B0GWRZF6HC": {
         "key": "B0GWRZF6HC",
         "title": "Magic: The Gathering The Hobbit Box - Treasures of Smaug | 6 Foil Borderless Cards, 6 Art Cards, 3 Play Boosters, Display Easel",
-        "price": "$42.74",
+        "price": "$56.99",
         "available": true,
         "lowStockNote": null,
         "url": "https://www.amazon.com/dp/B0GWRZF6HC",
@@ -113,7 +113,7 @@
       "B0GXC667JV": {
         "key": "B0GXC667JV",
         "title": "Magic: The Gathering Reality Fracture Collector Booster Box | 12 Packs",
-        "price": "$378.13",
+        "price": "$397.98",
         "available": true,
         "lowStockNote": null,
         "url": "https://www.amazon.com/dp/B0GXC667JV",
@@ -187,7 +187,7 @@
         "title": "Magic: The Gathering | Star Trek Play Booster Box",
         "price": "$124.92",
         "available": true,
-        "lowStockNote": null,
+        "lowStockNote": "Only 6 left in stock",
         "url": "https://www.amazon.com/dp/B0H6H2D3JF",
         "tabs": [
           "new_releases"
@@ -221,7 +221,7 @@
       "B0H6H1XTK6": {
         "key": "B0H6H1XTK6",
         "title": "Magic: The Gathering | Star Trek Bundle",
-        "price": "$48.45",
+        "price": "$49.99",
         "available": true,
         "lowStockNote": null,
         "url": "https://www.amazon.com/dp/B0H6H1XTK6",
@@ -305,7 +305,7 @@
       "B0GXCKJ5JH": {
         "key": "B0GXCKJ5JH",
         "title": "Magic: The Gathering Foundations Commander Deck - Wretched Ranks | 100-Card Deck + Accessories",
-        "price": "$41.01",
+        "price": "$44.92",
         "available": true,
         "lowStockNote": null,
         "url": "https://www.amazon.com/dp/B0GXCKJ5JH",
@@ -367,7 +367,7 @@
         "title": "Magic: The Gathering | Marvel Super Heroes Beginner Box | 2-Player Card Game | Includes 2 Tutorial Decks, 8 Themed Half-Decks, 2 Playboards, 2 Spindowns, and More",
         "price": "$28.82",
         "available": true,
-        "lowStockNote": "Only 2 left in stock",
+        "lowStockNote": null,
         "url": "https://www.amazon.com/dp/B0G87JWX8L",
         "tabs": [
           "new_releases"
@@ -403,7 +403,7 @@
         "title": "Magic: The Gathering | Marvel Super Heroes Collector Booster | 1 Pack of 15 Cards | Collectible Trading Card Game",
         "price": "$44.90",
         "available": true,
-        "lowStockNote": "Only 18 left in stock",
+        "lowStockNote": "Only 17 left in stock",
         "url": "https://www.amazon.com/dp/B0G8836V29",
         "tabs": [
           "new_releases"
@@ -449,9 +449,9 @@
       "B0GF44KXT4": {
         "key": "B0GF44KXT4",
         "title": "Magic: The Gathering | Marvel Super Heroes Collector’s Edition Commander Deck Bundle - Includes All 4 Surge Foil Decks (Avengers Assemble, Wakanda Forever, The Fantastic Four, Doom Prevails)",
-        "price": "$434.16",
+        "price": "$414.94",
         "available": true,
-        "lowStockNote": null,
+        "lowStockNote": "Only 12 left in stock",
         "url": "https://www.amazon.com/dp/B0GF44KXT4",
         "tabs": [
           "new_releases"
@@ -473,9 +473,9 @@
       "B0G86YW5XX": {
         "key": "B0G86YW5XX",
         "title": "Magic: The Gathering Marvel Super Heroes Commander Deck | Avengers Assemble, 100-Card Deck + Accessories",
-        "price": "$54.97",
+        "price": "$61.45",
         "available": true,
-        "lowStockNote": "Only 3 left in stock",
+        "lowStockNote": null,
         "url": "https://www.amazon.com/dp/B0G86YW5XX",
         "tabs": [
           "new_releases"
@@ -485,7 +485,7 @@
       "B0G87FZZQQ": {
         "key": "B0G87FZZQQ",
         "title": "Magic: The Gathering Marvel Super Heroes Commander Deck | Wakanda Forever, 100-Card Deck + Accessories",
-        "price": "$44.99",
+        "price": "$44.98",
         "available": true,
         "lowStockNote": null,
         "url": "https://www.amazon.com/dp/B0G87FZZQQ",
@@ -497,7 +497,7 @@
       "B0G87CH7TH": {
         "key": "B0G87CH7TH",
         "title": "Magic: The Gathering Marvel Super Heroes Commander Deck | The Fantastic Four, 100-Card Deck + Accessories",
-        "price": "$44.99",
+        "price": "$44.98",
         "available": true,
         "lowStockNote": null,
         "url": "https://www.amazon.com/dp/B0G87CH7TH",
@@ -509,7 +509,7 @@
       "B0G87C83NR": {
         "key": "B0G87C83NR",
         "title": "Magic: The Gathering Marvel Super Heroes Commander Deck | Doom Prevails, 100-Card Deck + Accessories",
-        "price": "$77.99",
+        "price": "$119.95",
         "available": true,
         "lowStockNote": null,
         "url": "https://www.amazon.com/dp/B0G87C83NR",
@@ -521,7 +521,7 @@
       "B0G89MWJMC": {
         "key": "B0G89MWJMC",
         "title": "Magic: The Gathering | Marvel Super Heroes Scene Box - Heroes United | 6 Foil Borderless Scene Cards, 6 Art Cards, 3 Play Boosters + Display Easel",
-        "price": "$31.86",
+        "price": "$31.81",
         "available": true,
         "lowStockNote": null,
         "url": "https://www.amazon.com/dp/B0G89MWJMC",
@@ -535,7 +535,7 @@
         "title": "Magic: The Gathering | Marvel Super Heroes Scene Box - Villains Unleashed | 6 Foil Borderless Scene Cards, 6 Art Cards, 3 Play Boosters + Display Easel",
         "price": "$28.00",
         "available": true,
-        "lowStockNote": "Only 14 left in stock",
+        "lowStockNote": "Only 11 left in stock",
         "url": "https://www.amazon.com/dp/B0G87734WB",
         "tabs": [
           "new_releases"
@@ -1037,7 +1037,7 @@
       "B0HNRT8VVZ": {
         "key": "B0HNRT8VVZ",
         "title": "Nauctis: The Sunken Realm Commander Deck - Terrors of the Abyss | 100-Card Magic: The Gathering Deck + Accessories",
-        "price": null,
+        "price": "$49.99",
         "available": false,
         "lowStockNote": null,
         "url": "https://www.amazon.com/dp/B0HNRT8VVZ",
@@ -1061,7 +1061,7 @@
       "B0HNR4L1NY": {
         "key": "B0HNR4L1NY",
         "title": "Nauctis: The Sunken Realm Commander Deck - Seal the Deal | 100-Card Magic: The Gathering Deck + Accessories",
-        "price": null,
+        "price": "$49.99",
         "available": false,
         "lowStockNote": null,
         "url": "https://www.amazon.com/dp/B0HNR4L1NY",
@@ -1099,7 +1099,7 @@
         "title": "Magic: The Gathering | Star Trek Commander Deck - Klingon Fury",
         "price": "$44.94",
         "available": true,
-        "lowStockNote": "Only 13 left in stock",
+        "lowStockNote": "Only 9 left in stock",
         "url": "https://www.amazon.com/dp/B0H6H7QSSD",
         "tabs": [
           "new_releases"
@@ -1119,7 +1119,36 @@
         "everAvailable": true
       }
     },
-    "pendingRestock": {}
+    "pendingRestock": {
+      "B0HNRT8VVZ": {
+        "item": {
+          "key": "B0HNRT8VVZ",
+          "title": "Nauctis: The Sunken Realm Commander Deck - Terrors of the Abyss | 100-Card Magic: The Gathering Deck + Accessories",
+          "price": "$49.99",
+          "available": true,
+          "lowStockNote": null,
+          "url": "https://www.amazon.com/dp/B0HNRT8VVZ",
+          "tabs": [
+            "preorder"
+          ]
+        },
+        "firstSeenAt": 1798571958230
+      },
+      "B0HNR4L1NY": {
+        "item": {
+          "key": "B0HNR4L1NY",
+          "title": "Nauctis: The Sunken Realm Commander Deck - Seal the Deal | 100-Card Magic: The Gathering Deck + Accessories",
+          "price": "$49.99",
+          "available": true,
+          "lowStockNote": null,
+          "url": "https://www.amazon.com/dp/B0HNR4L1NY",
+          "tabs": [
+            "preorder"
+          ]
+        },
+        "firstSeenAt": 1798571958230
+      }
+    }
   },
   "bestbuy": {
     "items": {
